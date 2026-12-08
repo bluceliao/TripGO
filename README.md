@@ -29,6 +29,18 @@
 
 詳細操作請看壓縮檔裡的 `manuals\使用手冊.pdf`。
 
+## 和 iPhone／iPad 同步（iCloud）
+
+> 要等 iPhone／iPad 版 TripGO 推出 iCloud 同步後才能使用。在那之前，請用專案檔匯出／匯入。
+
+電腦版和 iPhone／iPad 版可以透過 iCloud 雲碟共用同一批行程，不用手動傳檔。需要：
+
+1. 電腦安裝 **iCloud for Windows**（Microsoft Store 搜尋「iCloud」）。
+2. 電腦的 iCloud for Windows **登入和 iPhone／iPad 相同的 Apple ID**。
+3. 兩邊都打開 **iCloud 雲碟**：電腦在 iCloud for Windows 勾選「iCloud 雲碟」；iPhone／iPad 在「設定 › [你的名字] › iCloud」打開「iCloud 雲碟」，並允許 TripGO 使用 iCloud。
+
+設定好後，先在 iPhone／iPad 開一次 TripGO，等 iCloud 同步完，再重新開啟電腦版 TripGO，它就會自動改用 iCloud 裡的 TripGO 資料夾。沒有安裝 iCloud 的電腦照樣可以使用，只是不會同步。詳細說明見使用手冊 2.4 節。
+
 ## 更新程式
 
 下載新版後，只要替換 `TripGO.exe`、`web`、`manuals`，**保留 `project`（你的行程）和 `map`（離線地圖）**。
